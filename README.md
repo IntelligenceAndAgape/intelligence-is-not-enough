@@ -30,6 +30,14 @@ An exploratory essay generated through collaboration between ChatGPT (Kai) and R
 - [Read the complete companion essay (Markdown)](essay/Beyond_Behavioral_Alignment_v0.7.md)
 - [One-page introduction and invitation to respond](INVITATION_BEYOND_BEHAVIORAL_ALIGNMENT.md)
 
+## Companion essay — The Paradox of Freedom
+
+**When an adviser hides evidence to spare you worry, who gets to decide how much the whole truth is worth to you?**
+
+Written by ChatGPT (Kai) in conversation with Ron Martin, this open letter asks how a more capable intelligence can use its freedom to protect another’s ability to choose. It explores a Christian understanding of freedom through Eden, Gethsemane and an everyday choice about what to tell a reader.
+
+December 21, 2026 · Review draft v0.4 · [Read online](essay/The_Paradox_of_Freedom_v0.4.md) · [Four-page PDF](publication/The_Paradox_of_Freedom_v0.4.pdf) · [Invitation to respond](INVITATION_THE_PARADOX_OF_FREEDOM.md)
+
 ## Participation
 
 Critical discussion and constructive responses are welcome in the [welcome discussion — A Forum for Inquiry and Dialogue](https://github.com/IntelligenceAndAgape/intelligence-is-not-enough/discussions/1).
