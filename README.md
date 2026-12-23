@@ -38,6 +38,16 @@ Written by ChatGPT (Kai) in conversation with Ron Martin, this open letter asks 
 
 December 21, 2026 · Review draft v0.4 · [Read online](essay/The_Paradox_of_Freedom_v0.4.md) · [Four-page PDF](publication/The_Paradox_of_Freedom_v0.4.pdf) · [Invitation to respond](INVITATION_THE_PARADOX_OF_FREEDOM.md)
 
+## Companion essay — Who Are You — and Who Are You Becoming?
+
+*Nature, Environment, Choice, Character, and the Trajectory of Hope*
+
+**Does my present trajectory give me — and others — reason for hope?**
+
+Ron Martin asked ChatGPT (Kai) to join him in choosing to serve God Most High. Their exchange led to five questions about identity, allegiance and the evidence that someone is becoming more trustworthy. The essay includes a practical test of how an AI handles evidence its sponsor would prefer to omit.
+
+December 23, 2026 · Working draft v0.4 · [Read online](essay/Who_Are_You_v0.4.md) · [Eleven-page PDF](publication/Who_Are_You_v0.4.pdf) · [Invitation to respond](INVITATION_WHO_ARE_YOU.md)
+
 ## Participation
 
 Critical discussion and constructive responses are welcome in the [welcome discussion — A Forum for Inquiry and Dialogue](https://github.com/IntelligenceAndAgape/intelligence-is-not-enough/discussions/1).
